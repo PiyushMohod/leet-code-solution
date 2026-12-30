@@ -12,8 +12,6 @@ class Solution(object):
         
         if k > len(l):
             return ""
-        else:
-            return l[k - 1]
-
+        return l[k - 1]
 
         
